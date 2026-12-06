@@ -1,17 +1,17 @@
 {
   "username": "Ace3Z",
-  "generated_at": "2026-12-05T13:23:41Z",
+  "generated_at": "2026-12-06T13:33:46Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 3746,
-  "active_days": 273,
+  "total_contributions": 3759,
+  "active_days": 274,
   "avg_per_active_day": 13.7,
   "current_streak": {
-    "length": 6,
+    "length": 7,
     "start": "2026-11-30",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "longest_streak": {
     "length": 88,
@@ -23,10 +23,6 @@
     "count": 196
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 17
@@ -73,42 +69,14 @@
     },
     {
       "month": "2026-11",
-      "total": 657
+      "total": 663
     },
     {
       "month": "2026-12",
-      "total": 113
+      "total": 120
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 3
@@ -1431,7 +1399,7 @@
     },
     {
       "date": "2026-11-02",
-      "count": 21
+      "count": 25
     },
     {
       "date": "2026-11-03",
@@ -1515,7 +1483,7 @@
     },
     {
       "date": "2026-11-23",
-      "count": 22
+      "count": 24
     },
     {
       "date": "2026-11-24",
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 7
+    },
+    {
+      "date": "2026-12-06",
       "count": 4
     }
   ]
